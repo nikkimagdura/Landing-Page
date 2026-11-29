@@ -59,6 +59,24 @@ body {
     object-fit: contain;
 }
 
+/* BUTTON */
+.button {
+    display: inline-block;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 10px 30px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #2563EB;
+}
+
 /* TALENT INFORMATION SECTION */
 
 .talents {
@@ -157,6 +175,30 @@ body {
     color: #FFFFFF;
     border: 2px solid #FFFFFF;
     white-space: nowrap;
+}
+
+/* CTA BUTTON */
+.cta-button {
+    background-color: transparent;
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+}
+
+.cta-button:hover {
+    background-color: #FFFFFF;
+    color: #3882F6;
+}
+
+/* CTA ANIMATION */
+.cta-box {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.cta-box.show {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 /* FOOTER */
