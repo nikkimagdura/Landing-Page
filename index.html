@@ -126,6 +126,19 @@
     <footer class="footer">
         <p>Website created by MAGDURA | Images © HoYoverse</p>
     </footer>
+       <script>
+        const ctaBox = document.querySelector(".cta-box");
 
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                    observer.unobserve(entry.target);
+                }
+            });
+        });
+
+        observer.observe(ctaBox);
+    </script>
 </body>
 </html>
