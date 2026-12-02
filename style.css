@@ -224,6 +224,18 @@ body {
     color: #3882F6;
 }
 
+/* CTA ANIMATION */
+.cta-box {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.cta-box.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 /* FOOTER */
 .footer {
     background-color: #1F2937;
